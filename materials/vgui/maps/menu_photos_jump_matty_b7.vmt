@@ -1,0 +1,10 @@
+// jump_matty_b7's loading screen image (Open Tempus Network Database, MIT), made by jumphud/tools/make_tempus_maps.py
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/tempus/jump_matty_b7"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}

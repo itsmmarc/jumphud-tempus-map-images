@@ -1,0 +1,10 @@
+// jump_attached2_rcx's loading screen image (Open Tempus Network Database, MIT), made by jumphud/tools/make_tempus_maps.py
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/tempus/jump_attached2_rcx"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}

@@ -1,0 +1,4 @@
+"jumphud_tempus_map_images"
+{
+	"ui_version"	"3"	// TF2 ignores the resource/ files of a folder without this (the same as jumphud's info.vdf)
+}
