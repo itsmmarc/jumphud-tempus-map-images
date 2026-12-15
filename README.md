@@ -6,12 +6,12 @@ Images are all sourced from the [Open Tempus Network Database](https://github.co
 
 ## Installation
 
-1. Download the latest release
+1. Download the repo. _Click the green `Code` button > `Download ZIP`_
 
 2. Navigate to your Team Fortress 2 installation. The easiest way is to right click on the game in your Steam library and select `Manage > Browse local files`
 
 3. Unzip the download into `tf/custom`
 
-4. Rename the folder to `#jumphud-tempus-map-images`. \_It must start with a `#` so it takes priority over `jumphud` alphabetically.
+4. Rename the folder to `#jumphud-tempus-map-images`. _It must start with a `#` so it takes priority over `jumphud` alphabetically._
 
 5. In the end, the folder structure should look like `Steam/steamapps/common/Team Fortress 2/tf/custom/#jumphud-tempus-map-images/resource/`
