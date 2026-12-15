@@ -15,3 +15,7 @@ Images are all sourced from the [Open Tempus Network Database](https://github.co
 4. Rename the folder to `#jumphud-tempus-map-images`. _It must start with a `#` so it takes priority over `jumphud` alphabetically._
 
 5. In the end, the folder structure should look like `Steam/steamapps/common/Team Fortress 2/tf/custom/#jumphud-tempus-map-images/resource/`
+
+## Using with other HUDs
+
+Delete the `resource` folder so your hud's loading screen isn't overwritten.
