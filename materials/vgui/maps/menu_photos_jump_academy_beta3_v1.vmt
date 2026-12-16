@@ -1,0 +1,10 @@
+// jump_academy_beta3_v1's loading screen image, shared jump_academy texture
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/tempus/jump_academy"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}
