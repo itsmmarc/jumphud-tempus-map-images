@@ -1,8 +1,8 @@
 # JumpHUD Tempus Map Loading Screen Images
 
-An addon for JumpHUD that adds loading screen images for every map on tempus.
+An addon for JumpHUD that adds loading screen images for every map on tempus, and for the game's own maps.
 
-Images are all sourced from the [Open Tempus Network Database](https://github.com/wfzq/Open-Tempus-Network-Database)
+The Tempus map images are sourced from the [Open Tempus Network Database](https://github.com/wfzq/Open-Tempus-Network-Database), and the game's own maps from the [Official Team Fortress Wiki](https://wiki.teamfortress.com/wiki/List_of_maps)
 
 ## Installation
 
@@ -22,4 +22,4 @@ Delete the `resource` folder so your hud's loading screen isn't overwritten.
 
 ## Adding new maps
 
-`tools/make_tempus_maps.py` converts the database's images. It skips maps that are already here. The steps are at the top of the file.
+`tools/make_map_images.py` converts the database's images, and with `--wiki` the wiki's, which `tools/download_map_images.py` downloads. It skips maps that are already here. The steps are at the top of each file.

@@ -1,0 +1,10 @@
+// tc_hydro's loading screen image (Official Team Fortress Wiki), made by tools/make_map_images.py
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/maps/tc_hydro"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}

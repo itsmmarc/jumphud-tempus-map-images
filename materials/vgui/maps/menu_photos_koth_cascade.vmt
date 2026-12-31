@@ -1,0 +1,10 @@
+// koth_cascade's loading screen image (Official Team Fortress Wiki), made by tools/make_map_images.py
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/maps/koth_cascade"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}

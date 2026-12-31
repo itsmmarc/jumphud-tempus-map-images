@@ -1,0 +1,10 @@
+// vsh_tinyrock's loading screen image (Official Team Fortress Wiki), made by tools/make_map_images.py
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/logos/jh/maps/vsh_tinyrock"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" 1
+	"$nolod" 1
+}
